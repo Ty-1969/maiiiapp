@@ -7,3 +7,7 @@ Structure
 - `/en/privacy/{app}.html` (app-specific addendum)
 - `/en/support/common.html` (common support)
 - `/en/support/{app}.html` (app-specific support)
+
+Apps
+- Happy Poke, Maiii-Focus, MaiiiFinale, Puzzle2Play
+- Mapping: `/mapping.json`

@@ -3,21 +3,26 @@
     {
       "slug": "happypoke",
       "bundle_id": "com.happypoke.app",
-      "privacy_url": "https://Ty-1969.github.io/maiiiapp/en/privacy/happypoke.html",
-      "support_url": "https://Ty-1969.github.io/maiiiapp/en/support/happypoke.html"
+      "privacy_url": "https://ty-1969.github.io/maiiiapp/en/privacy/happypoke.html",
+      "support_url": "https://ty-1969.github.io/maiiiapp/en/support/happypoke.html"
     },
     {
       "slug": "maiiifocus",
       "bundle_id": "tw.maiii.MaiiiFocus",
-      "privacy_url": "https://Ty-1969.github.io/maiiiapp/en/privacy/maiiifocus.html",
-      "support_url": "https://Ty-1969.github.io/maiiiapp/en/support/maiiifocus.html"
+      "privacy_url": "https://ty-1969.github.io/maiiiapp/en/privacy/maiiifocus.html",
+      "support_url": "https://ty-1969.github.io/maiiiapp/en/support/maiiifocus.html"
     },
     {
       "slug": "maiiifinale",
       "bundle_id": "com.maiii.MaiiiFinale",
-      "privacy_url": "https://Ty-1969.github.io/maiiiapp/en/privacy/maiiifinale.html",
-      "support_url": "https://Ty-1969.github.io/maiiiapp/en/support/maiiifinale.html"
+      "privacy_url": "https://ty-1969.github.io/maiiiapp/en/privacy/maiiifinale.html",
+      "support_url": "https://ty-1969.github.io/maiiiapp/en/support/maiiifinale.html"
+    },
+    {
+      "slug": "puzzle2play",
+      "bundle_id": "com.puzzle2play.app",
+      "privacy_url": "https://ty-1969.github.io/maiiiapp/en/privacy/puzzle2play.html",
+      "support_url": "https://ty-1969.github.io/maiiiapp/en/support/puzzle2play.html"
     }
   ]
 }
-
