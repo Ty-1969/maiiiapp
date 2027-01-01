@@ -1,8 +1,8 @@
 # URL 紀錄檔（Privacy / Support pages）
 
-版本：v1.1  
+版本：v1.3  
 建立日期：2026-10-05  
-最近更新：2026-12-18  
+最近更新：2027-01-01  
 負責人：Ty-1969
 
 目的：集中紀錄所有用於 App Store / Play Console 的支援 URL 與隱私權政策 URL、對應的 bundle id、公開網址與版本歷史。日後對任一頁面做變更時，務必在此檔案新增一筆變更紀錄（version++ / date / 作者 / 變更說明 / 受影響 URL）。
@@ -11,7 +11,7 @@
 - 隱私/支援文件： `docs/`（GitHub Pages 發佈來源）  
 - 映射檔： `docs/mapping.json`
 
-當前紀錄（v1.1）
+當前紀錄（v1.3）
 
 - Happy Poke
   - bundle_id: `com.happypoke.app`
@@ -27,9 +27,13 @@
 
 - MaiiiFinale
   - bundle_id: `com.maiii.MaiiiFinale`
+  - display name: Maip
   - privacy (EN): https://ty-1969.github.io/maiiiapp/en/privacy/maiiifinale.html
   - support (EN): https://ty-1969.github.io/maiiiapp/en/support/maiiifinale.html
-  - repo source: `docs/en/privacy/maiiifinale.md`, `docs/en/support/maiiifinale.md`
+  - privacy (ZH): https://ty-1969.github.io/maiiiapp/privacy/maiiifinale.html
+  - support (ZH): https://ty-1969.github.io/maiiiapp/support/maiiifinale.html
+  - repo source: `docs/en/privacy/maiiifinale.md`, `docs/en/support/maiiifinale.md`, `docs/privacy/maiiifinale.md`, `docs/support/maiiifinale.md`
+  - notes: 共用 common 主文；專屬頁揭露相機掃描、照片選擇器、加入相簿、PDF 本機讀取。主畫面顯示名稱為 Maip，刪除 App 時請找這個名稱。上架請填 EN URL。
 
 - Puzzle2Play
   - bundle_id: `com.puzzle2play.app`
@@ -40,6 +44,16 @@
   - repo source: `docs/en/privacy/puzzle2play.md`, `docs/en/support/puzzle2play.md`, `docs/privacy/puzzle2play.md`, `docs/support/puzzle2play.md`
   - notes: 共用 common 主文；專屬頁揭露相簿、區域網路／Bonjour、同場裝置傳照片（非雲端）。上架請填 EN URL。
 
+- Woody Browser
+  - bundle_id: `com.woody.local`
+  - display name: Woody Browser
+  - privacy (EN): https://ty-1969.github.io/maiiiapp/en/privacy/woody.html
+  - support (EN): https://ty-1969.github.io/maiiiapp/en/support/woody.html
+  - privacy (ZH): https://ty-1969.github.io/maiiiapp/privacy/woody.html
+  - support (ZH): https://ty-1969.github.io/maiiiapp/support/woody.html
+  - repo source: `docs/en/privacy/woody.md`, `docs/en/support/woody.md`, `docs/privacy/woody.md`, `docs/support/woody.md`
+  - notes: 共用 common 主文；專屬頁揭露預設不留網站資料、記住網站登入、DuckDuckGo 搜尋、easylist.to 規則下載。現行 Bundle ID 仍為開發用 `com.woody.local`，正式上架識別若變更須同步本檔與 mapping.json。上架請填 EN URL。
+
 - 共用文件 / 其他
   - common privacy (EN): https://ty-1969.github.io/maiiiapp/en/privacy/common.html (`docs/en/privacy/common.md`)
   - common support (EN): https://ty-1969.github.io/maiiiapp/en/support/common.html (`docs/en/support/common.md`)
@@ -49,6 +63,26 @@
   - support templates (ZH raw): https://raw.githubusercontent.com/Ty-1969/maiiiapp/main/docs/support/artifacts/support-response-templates_zh.md
 
 變更紀錄
+
+- v1.3 — 2027-01-01 — Ty-1969 / cursoragent
+  - 變更說明：新增 Woody Browser 專屬隱私／支援頁（EN＋ZH）；更新 mapping.json 與首頁 App 清單。
+  - 受影響檔案 / URL：
+    - `docs/en/privacy/woody.md` → https://ty-1969.github.io/maiiiapp/en/privacy/woody.html
+    - `docs/en/support/woody.md` → https://ty-1969.github.io/maiiiapp/en/support/woody.html
+    - `docs/privacy/woody.md` → https://ty-1969.github.io/maiiiapp/privacy/woody.html
+    - `docs/support/woody.md` → https://ty-1969.github.io/maiiiapp/support/woody.html
+    - `docs/mapping.json`
+    - `docs/index.md`
+    - `md/specs/artifacts/URL-record.md`
+
+- v1.2 — 2027-01-01 — Ty-1969 / cursoragent
+  - 變更說明：更新 MaiiiFinale 隱私／支援頁（EN＋ZH），對齊主畫面名稱 Maip、相機掃描、照片選擇器、加入相簿、PDF 本機讀取，以及刪除 App 後相簿掃描頁仍可能保留。
+  - 受影響檔案 / URL：
+    - `docs/en/privacy/maiiifinale.md` → https://ty-1969.github.io/maiiiapp/en/privacy/maiiifinale.html
+    - `docs/en/support/maiiifinale.md` → https://ty-1969.github.io/maiiiapp/en/support/maiiifinale.html
+    - `docs/privacy/maiiifinale.md` → https://ty-1969.github.io/maiiiapp/privacy/maiiifinale.html
+    - `docs/support/maiiifinale.md` → https://ty-1969.github.io/maiiiapp/support/maiiifinale.html
+    - `md/specs/artifacts/URL-record.md`
 
 - v1.1 — 2026-12-18 — Ty-1969 / cursoragent
   - 變更說明：新增 Puzzle2Play 專屬隱私／支援頁（EN＋ZH）；更新 mapping.json；納入 URL 紀錄檔。

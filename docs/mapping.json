@@ -23,6 +23,12 @@
       "bundle_id": "com.puzzle2play.app",
       "privacy_url": "https://ty-1969.github.io/maiiiapp/en/privacy/puzzle2play.html",
       "support_url": "https://ty-1969.github.io/maiiiapp/en/support/puzzle2play.html"
+    },
+    {
+      "slug": "woody",
+      "bundle_id": "com.woody.local",
+      "privacy_url": "https://ty-1969.github.io/maiiiapp/en/privacy/woody.html",
+      "support_url": "https://ty-1969.github.io/maiiiapp/en/support/woody.html"
     }
   ]
 }

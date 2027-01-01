@@ -9,5 +9,5 @@ Structure
 - `/en/support/{app}.html` (app-specific support)
 
 Apps
-- Happy Poke, Maiii-Focus, MaiiiFinale, Puzzle2Play
+- Happy Poke, Maiii-Focus, MaiiiFinale, Puzzle2Play, Woody Browser
 - Mapping: `/mapping.json`
