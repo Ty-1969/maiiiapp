@@ -1,5 +1,10 @@
 隱私權政策 — Happy Poke（App 專屬附錄）
 Bundle ID：com.happypoke.app
+最後更新：2027-01-01
+
+本頁與共用主文
+- 共用主文：https://ty-1969.github.io/maiiiapp/privacy/common.html
+- 若共用主文與本頁不同，以本頁為準。
 
 主要差異與權限
 - 相機（Camera）：用於拍攝獎品或遊戲相關照片，照片僅存放於本機裝置，不會自動上傳。

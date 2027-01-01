@@ -3,6 +3,11 @@
 Bundle ID：com.woody.local
 最後更新：2027-01-01
 
+本頁與共用主文
+- 共用主文：https://ty-1969.github.io/maiiiapp/privacy/common.html
+- 本頁說明 Woody Browser 的實際作法。若共用主文與本頁不同，以本頁為準。
+- Woody Browser 不會蒐集或上傳裝置識別碼、當機紀錄或分析資料。
+
 主要差異與權限
 - 本 App 不需要帳號，不使用相機、相簿、定位或追蹤權限。
 - 預設使用非持久性網站資料儲存：Cookie、網站資料只保存在本次使用期間，且不保存瀏覽歷史。

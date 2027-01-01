@@ -3,6 +3,11 @@ Display name: Woody Browser
 Bundle ID: com.woody.local
 Last updated: 2027-01-01
 
+This page and the common policy
+- Common policy: https://ty-1969.github.io/maiiiapp/en/privacy/common.html
+- This page describes Woody Browser's actual practices. If the common policy and this page differ, this page controls.
+- Woody Browser does not collect or upload device identifiers, crash reports, or analytics data.
+
 Permissions and differences
 - This app does not require an account and does not use camera, photo library, location, or tracking permissions.
 - By default it uses a non-persistent website data store: cookies and website data stay only for the current session, and browsing history is not kept.

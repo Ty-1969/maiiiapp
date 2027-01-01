@@ -1,5 +1,10 @@
 隱私權政策 — Maiii-Focus（App 專屬附錄）
 Bundle ID：tw.maiii.MaiiiFocus
+最後更新：2027-01-01
+
+本頁與共用主文
+- 共用主文：https://ty-1969.github.io/maiiiapp/privacy/common.html
+- 若共用主文與本頁不同，以本頁為準。
 
 主要差異與權限
 - 本 App 採「本機優先」原則：瀏覽內容、阻擋規則與場次記錄皆保存在本機，不會上傳至雲端。

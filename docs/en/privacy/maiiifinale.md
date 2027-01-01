@@ -3,6 +3,10 @@ Display name: Maip
 Bundle ID: com.maiii.MaiiiFinale
 Last updated: 2027-01-01
 
+This page and the common policy
+- Common policy: https://ty-1969.github.io/maiiiapp/en/privacy/common.html
+- If the common policy and this page differ, this page controls.
+
 Permissions and differences
 - Camera: used to scan paper scores. Recognition runs only on this device. Images are not uploaded to our servers.
 - Photos: when you import score pages from the photo library, the system photo picker is used and only the items you select are read.

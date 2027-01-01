@@ -1,6 +1,6 @@
 # URL 紀錄檔（Privacy / Support pages）
 
-版本：v1.3  
+版本：v1.4  
 建立日期：2026-10-05  
 最近更新：2027-01-01  
 負責人：Ty-1969
@@ -11,7 +11,7 @@
 - 隱私/支援文件： `docs/`（GitHub Pages 發佈來源）  
 - 映射檔： `docs/mapping.json`
 
-當前紀錄（v1.3）
+當前紀錄（v1.4）
 
 - Happy Poke
   - bundle_id: `com.happypoke.app`
@@ -56,13 +56,27 @@
 
 - 共用文件 / 其他
   - common privacy (EN): https://ty-1969.github.io/maiiiapp/en/privacy/common.html (`docs/en/privacy/common.md`)
+  - common privacy (ZH): https://ty-1969.github.io/maiiiapp/privacy/common.html (`docs/privacy/common.md`)
   - common support (EN): https://ty-1969.github.io/maiiiapp/en/support/common.html (`docs/en/support/common.md`)
+  - notes: 共用隱私主文不再寫預設蒐集裝置識別碼或當機紀錄；各 App 專屬附錄與共用主文不同時，以專屬附錄為準。
   - mapping.json: https://ty-1969.github.io/maiiiapp/mapping.json (`docs/mapping.json`)
   - site homepage: https://ty-1969.github.io/maiiiapp/ (`docs/index.md`)
   - support templates (EN raw): https://raw.githubusercontent.com/Ty-1969/maiiiapp/main/docs/support/artifacts/support-response-templates_en.md
   - support templates (ZH raw): https://raw.githubusercontent.com/Ty-1969/maiiiapp/main/docs/support/artifacts/support-response-templates_zh.md
 
 變更紀錄
+
+- v1.4 — 2027-01-01 — Ty-1969 / cursoragent
+  - 變更說明：修正共用隱私主文與各 App 專屬附錄的蒐集說法衝突。共用頁改為目前 App 不上傳裝置識別碼、當機紀錄或分析資料；各專屬附錄加註若與共用主文不同，以專屬附錄為準。Woody Browser 專屬頁並寫明不蒐集上述資料。
+  - 受影響檔案 / URL：
+    - `docs/privacy/common.md` → https://ty-1969.github.io/maiiiapp/privacy/common.html
+    - `docs/en/privacy/common.md` → https://ty-1969.github.io/maiiiapp/en/privacy/common.html
+    - `docs/privacy/happypoke.md`、`docs/en/privacy/happypoke.md`
+    - `docs/privacy/maiiifocus.md`、`docs/en/privacy/maiiifocus.md`
+    - `docs/privacy/maiiifinale.md`、`docs/en/privacy/maiiifinale.md`
+    - `docs/privacy/puzzle2play.md`、`docs/en/privacy/puzzle2play.md`
+    - `docs/privacy/woody.md`、`docs/en/privacy/woody.md`
+    - `md/specs/artifacts/URL-record.md`
 
 - v1.3 — 2027-01-01 — Ty-1969 / cursoragent
   - 變更說明：新增 Woody Browser 專屬隱私／支援頁（EN＋ZH）；更新 mapping.json 與首頁 App 清單。

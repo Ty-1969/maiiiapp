@@ -1,5 +1,10 @@
 Privacy — Happy Poke (App addendum)
 Bundle ID: com.happypoke.app
+Last updated: 2027-01-01
+
+This page and the common policy
+- Common policy: https://ty-1969.github.io/maiiiapp/en/privacy/common.html
+- If the common policy and this page differ, this page controls.
 
 Permissions and differences
 - Camera: used to take photos for prizes. Photos are stored locally on the device and not uploaded automatically.

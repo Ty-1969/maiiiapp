@@ -1,5 +1,10 @@
 Privacy — Maiii-Focus (App addendum)
 Bundle ID: tw.maiii.MaiiiFocus
+Last updated: 2027-01-01
+
+This page and the common policy
+- Common policy: https://ty-1969.github.io/maiiiapp/en/privacy/common.html
+- If the common policy and this page differ, this page controls.
 
 Permissions and differences
 - Local-first design: session data, blocking rules, and browsing records are stored on-device and not uploaded.

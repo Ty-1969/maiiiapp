@@ -1,6 +1,10 @@
 Privacy — Puzzle2Play (App addendum)
 Bundle ID: com.puzzle2play.app
-Last updated: 2026-12-18
+Last updated: 2027-01-01
+
+This page and the common policy
+- Common policy: https://ty-1969.github.io/maiiiapp/en/privacy/common.html
+- If the common policy and this page differ, this page controls.
 
 Permissions and differences
 - Photo Library: used to choose a photo that becomes the puzzle image. Photos are not uploaded to our servers.

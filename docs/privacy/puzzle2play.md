@@ -1,6 +1,10 @@
 隱私權政策 — Puzzle2Play（App 專屬附錄）
 Bundle ID：com.puzzle2play.app
-最後更新：2026-12-18
+最後更新：2027-01-01
+
+本頁與共用主文
+- 共用主文：https://ty-1969.github.io/maiiiapp/privacy/common.html
+- 若共用主文與本頁不同，以本頁為準。
 
 主要差異與權限
 - 相簿：用於選擇要製作成拼圖的照片。照片不會上傳至我們的伺服器。
